@@ -2,9 +2,17 @@
 
 Ferramenta que recebe um link de vídeo do YouTube, ou um CSV com vários, e baixa o áudio em MP3. Funciona pela linha de comando ou por uma interface gráfica simples, no Linux e no Windows.
 
+## Executável para Windows
+
+Baixe o [ktasom.exe](https://github.com/micaelps/ktasom/releases/download/windows/ktasom.exe) e dê dois cliques. Ele abre a [interface gráfica](#interface-gráfica) e já inclui Python, yt-dlp, ffmpeg e deno, então não é preciso instalar mais nada.
+
+A abertura demora alguns segundos, porque o programa se extrai em uma pasta temporária. O Windows pode exibir um aviso do SmartScreen, já que o executável não é assinado: clique em **Mais informações** e em **Executar assim mesmo**.
+
+O yt-dlp embutido não se atualiza sozinho. Se os downloads pararem de funcionar, baixe o executável de novo. Para gerar uma versão com o yt-dlp mais recente, rode o workflow **windows exe** na aba Actions do repositório.
+
 ## Requisitos
 
-Estes programas precisam estar instalados, tanto para a CLI quanto para a interface gráfica:
+Quem usa o executável pode pular esta seção e a de instalação. Estes programas precisam estar instalados, tanto para a CLI quanto para a interface gráfica:
 
 - [Python](https://www.python.org/downloads/) 3.11 ou mais recente
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp)
